@@ -42,14 +42,14 @@ export function normalizeSettings(raw = {}) {
 }
 
 /**
- * Which route to open. We pass the Monday of the first week: Proton snaps to the
- * user's own week start (Monday or Sunday etc.), and a Monday lies in the intended
- * week for every setting.
+ * Which route to open. We pass today (or the same weekday one week back): Proton snaps
+ * the view to the start of that week using the user's own week-start setting (Monday,
+ * Sunday or Saturday), and today always lies in the current week, whatever the setting.
  * Returns { view, date, range } where range is undefined for a single week.
  */
 export function computeTarget(now, rawSettings, timeZone) {
   const { weeks, startWeeksBack } = normalizeSettings(rawSettings);
-  const date = addDays(mondayOf(todayInZone(now, timeZone)), -7 * startWeeksBack);
+  const date = addDays(todayInZone(now, timeZone), -7 * startWeeksBack);
   if (weeks === 1) return { view: ROUTE.singleWeekView, date, range: undefined };
   return { view: ROUTE.rollingView, date, range: weeks - 1 };
 }
