@@ -39,6 +39,9 @@ export function buildPath(prefix, { view, date, range }) {
 export function checkApplied(pending, pathname, appReady) {
   if (!appReady) return 'unknown';
   const now = parsePath(pathname);
-  const ok = now && now.view === pending.view && (now.range ?? null) === pending.range;
-  return ok ? 'ok' : 'failed';
+  if (!now || (now.range ?? null) !== pending.range) return 'failed';
+  // Without a range, Proton drops today's date from the URL, and the view too when it is
+  // the user's default view: "/u/3/week/2026/12/7" becomes "/u/3/week" or just "/u/3".
+  const viewKept = now.view === pending.view || (pending.range === null && now.view === undefined);
+  return viewKept ? 'ok' : 'failed';
 }

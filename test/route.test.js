@@ -62,3 +62,16 @@ test('checkApplied: single-week view has no range', () => {
   const pending = { path: '/u/3/week/2026/11/2', view: 'week', range: null };
   assert.equal(checkApplied(pending, '/u/3/week/2026/11/2', true), 'ok');
 });
+
+test('checkApplied: single week on today, Proton shortens the URL', () => {
+  const pending = { path: '/u/3/week/2026/12/7', view: 'week', range: null };
+  assert.equal(checkApplied(pending, '/u/3/week', true), 'ok');
+  assert.equal(checkApplied(pending, '/u/3', true), 'ok'); // week is the default view
+  assert.equal(checkApplied(pending, '/u/3/month', true), 'failed');
+});
+
+test('checkApplied: a rolling view never passes without its range', () => {
+  const pending = { path: '/u/3/month/2026/12/7/2', view: 'month', range: 2 };
+  assert.equal(checkApplied(pending, '/u/3', true), 'failed');
+  assert.equal(checkApplied(pending, '/u/3/month', true), 'failed');
+});
