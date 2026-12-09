@@ -1,0 +1,44 @@
+{
+  "extDescription": {
+    "message": "Shows a rolling multi-week view in Proton Calendar. Unofficial; not affiliated with Proton AG."
+  },
+  "commandApply": {
+    "message": "Apply the rolling multi-week view"
+  },
+  "weeks": {
+    "message": "Number of weeks"
+  },
+  "start": {
+    "message": "Start"
+  },
+  "thisWeek": {
+    "message": "This week"
+  },
+  "lastWeek": {
+    "message": "Last week"
+  },
+  "autoApply": {
+    "message": "Apply automatically on load"
+  },
+  "applyNow": {
+    "message": "Apply now"
+  },
+  "disclaimer": {
+    "message": "Unofficial. Not affiliated with Proton AG. Makes no network requests."
+  },
+  "saved": {
+    "message": "Saved"
+  },
+  "saveFailed": {
+    "message": "Could not save"
+  },
+  "openCalendarFirst": {
+    "message": "Open Proton Calendar in this tab first"
+  },
+  "toastFailed": {
+    "message": "Couldn’t set rolling view – Proton may have changed"
+  },
+  "dismiss": {
+    "message": "Dismiss"
+  }
+}

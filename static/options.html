@@ -15,24 +15,24 @@
   </style>
 </head>
 <body>
-  <label>Number of weeks
+  <label><span data-i18n="weeks">Number of weeks</span>
     <select id="weeks">
       <option value="1">1</option><option value="2">2</option><option value="3">3</option>
       <option value="4">4</option><option value="5">5</option><option value="6">6</option>
     </select>
   </label>
-  <label>Start
+  <label><span data-i18n="start">Start</span>
     <select id="startWeeksBack">
-      <option value="0">This week</option>
-      <option value="1">Last week</option>
+      <option value="0" data-i18n="thisWeek">This week</option>
+      <option value="1" data-i18n="lastWeek">Last week</option>
     </select>
   </label>
-  <label>Apply automatically on load
+  <label><span data-i18n="autoApply">Apply automatically on load</span>
     <input type="checkbox" id="autoApply">
   </label>
-  <button type="button" id="apply">Apply now</button>
+  <button type="button" id="apply" data-i18n="applyNow">Apply now</button>
   <div id="status" role="status"></div>
-  <small>Unofficial. Not affiliated with Proton AG. Makes no network requests.</small>
+  <small data-i18n="disclaimer">Unofficial. Not affiliated with Proton AG. Makes no network requests.</small>
   <script src="options.js"></script>
 </body>
 </html>

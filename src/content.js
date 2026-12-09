@@ -9,6 +9,7 @@ import {
 import { computeTarget, normalizeSettings } from './dates.js';
 import { buildPath, checkApplied, getPrefix, isRewritable, parsePath } from './route.js';
 import { showToast } from './toast.js';
+import { t } from './i18n.js';
 
 const api = globalThis.browser ?? globalThis.chrome;
 const log = (...args) => console.warn('[Rolling Weeks]', ...args);
@@ -65,7 +66,7 @@ async function verifyPending(raw) {
   const result = checkApplied(pending, location.pathname, !!ready);
   if (result === 'failed') {
     log('rolling view not applied', { expected: pending, actualPath: location.pathname });
-    showToast(TOAST_TEXT);
+    showToast(t('toastFailed', TOAST_TEXT));
   } else if (result === 'unknown') {
     log('calendar did not finish rendering in time; not checking the view', { selector: SELECTORS.appReady });
   }
@@ -92,13 +93,13 @@ api.runtime.onMessage.addListener((message) => {
   const prefix = getPrefix(location.pathname);
   if (!prefix) {
     log('no account prefix in URL; open a calendar page first', location.pathname);
-    showToast(TOAST_TEXT);
+    showToast(t('toastFailed', TOAST_TEXT));
     return;
   }
-  navigateTo(prefix, 'assign').catch((err) => { log('apply failed', err); showToast(TOAST_TEXT); });
+  navigateTo(prefix, 'assign').catch((err) => { log('apply failed', err); showToast(t('toastFailed', TOAST_TEXT)); });
 });
 
 autoApply().catch((err) => {
   log('unexpected error', err);
-  showToast(TOAST_TEXT);
+  showToast(t('toastFailed', TOAST_TEXT));
 });

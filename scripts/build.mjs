@@ -40,6 +40,7 @@ for (const [name, manifest] of Object.entries(manifests)) {
     legalComments: 'none',
   });
   await cp(path.join(root, 'static/options.html'), path.join(out, 'options.html'));
+  await cp(path.join(root, 'static/_locales'), path.join(out, '_locales'), { recursive: true });
   await cp(path.join(root, 'static/icons'), path.join(out, 'icons'), { recursive: true });
   await writeFile(path.join(out, 'manifest.json'), JSON.stringify(manifest, null, 2) + '\n');
   console.log(`built dist/${name}`);
