@@ -1,0 +1,44 @@
+{
+  "extDescription": {
+    "message": "Mostra uma visualização contínua de várias semanas no Proton Calendar. Não oficial; sem afiliação com a Proton AG."
+  },
+  "commandApply": {
+    "message": "Aplicar a visualização contínua de várias semanas"
+  },
+  "weeks": {
+    "message": "Número de semanas"
+  },
+  "start": {
+    "message": "Início"
+  },
+  "thisWeek": {
+    "message": "Esta semana"
+  },
+  "lastWeek": {
+    "message": "Semana passada"
+  },
+  "autoApply": {
+    "message": "Aplicar automaticamente ao carregar"
+  },
+  "applyNow": {
+    "message": "Aplicar agora"
+  },
+  "disclaimer": {
+    "message": "Não oficial. Sem afiliação com a Proton AG. Não faz solicitações de rede."
+  },
+  "saved": {
+    "message": "Salvo"
+  },
+  "saveFailed": {
+    "message": "Não foi possível salvar"
+  },
+  "openCalendarFirst": {
+    "message": "Abra primeiro o Proton Calendar nesta aba"
+  },
+  "toastFailed": {
+    "message": "Não foi possível aplicar a visualização contínua – o Proton pode ter mudado"
+  },
+  "dismiss": {
+    "message": "Fechar"
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "extDescription": {
+    "message": "Affiche une vue glissante de plusieurs semaines dans Proton Calendar. Non officiel ; non affilié à Proton AG."
+  },
+  "commandApply": {
+    "message": "Appliquer la vue glissante sur plusieurs semaines"
+  },
+  "weeks": {
+    "message": "Nombre de semaines"
+  },
+  "start": {
+    "message": "Début"
+  },
+  "thisWeek": {
+    "message": "Cette semaine"
+  },
+  "lastWeek": {
+    "message": "La semaine dernière"
+  },
+  "autoApply": {
+    "message": "Appliquer automatiquement au chargement"
+  },
+  "applyNow": {
+    "message": "Appliquer maintenant"
+  },
+  "disclaimer": {
+    "message": "Non officiel. Non affilié à Proton AG. N’effectue aucune requête réseau."
+  },
+  "saved": {
+    "message": "Enregistré"
+  },
+  "saveFailed": {
+    "message": "Échec de l’enregistrement"
+  },
+  "openCalendarFirst": {
+    "message": "Ouvrez d’abord Proton Calendar dans cet onglet"
+  },
+  "toastFailed": {
+    "message": "Impossible d’appliquer la vue glissante – Proton a peut-être changé"
+  },
+  "dismiss": {
+    "message": "Fermer"
+  }
+}
