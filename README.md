@@ -19,7 +19,9 @@ Open calendar.proton.me and you get the rolling view. Click the toolbar icon to 
 
 Changes save right away. **Apply now** (or `Alt+Shift+R`) re-applies the view, e.g. after you've jumped to some other date.
 
-Tested in Firefox.
+Tested in Firefox and Chrome, also with Proton Calendar installed as an app (PWA) in Chrome.
+
+The popup is available in English, German, Spanish, French, Italian and Brazilian Portuguese, following your browser's language.
 
 ## No extension? Use a bookmark
 
