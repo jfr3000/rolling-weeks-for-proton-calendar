@@ -11,6 +11,11 @@ const status = $('status');
 for (const el of document.querySelectorAll('[data-i18n]')) {
   el.textContent = t(el.dataset.i18n, el.textContent);
 }
+// Some languages name the unit in the choice itself ("3 Wochen"), others show the bare number.
+for (const option of $('weeks').options) {
+  const n = option.value;
+  option.textContent = n === '1' ? t('weeksOptionOne', n) : t('weeksOption', n, [n]);
+}
 document.documentElement.lang = api.i18n?.getUILanguage?.() || 'en';
 
 function flash(text) {

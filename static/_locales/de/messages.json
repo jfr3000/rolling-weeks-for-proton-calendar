@@ -1,12 +1,18 @@
 {
   "extDescription": {
-    "message": "Zeigt in Proton Calendar eine fortlaufende Mehrwochenansicht. Inoffiziell; nicht mit der Proton AG verbunden."
+    "message": "Zeigt in Proton Calendar eine flexible Wochenansicht mit mehreren Wochen. Inoffiziell; nicht mit der Proton AG verbunden."
   },
   "commandApply": {
-    "message": "Fortlaufende Mehrwochenansicht anwenden"
+    "message": "Flexible Wochenansicht anwenden"
   },
   "weeks": {
-    "message": "Anzahl Wochen"
+    "message": "Anzeigen für"
+  },
+  "weeksOptionOne": {
+    "message": "1 Woche"
+  },
+  "weeksOption": {
+    "message": "$1 Wochen"
   },
   "start": {
     "message": "Beginn"
@@ -33,7 +39,7 @@
     "message": "Öffne zuerst Proton Calendar in diesem Tab"
   },
   "toastFailed": {
-    "message": "Fortlaufende Ansicht konnte nicht gesetzt werden – Proton hat sich vielleicht geändert"
+    "message": "Flexible Wochenansicht konnte nicht gesetzt werden – Proton hat sich vielleicht geändert"
   },
   "dismiss": {
     "message": "Schließen"

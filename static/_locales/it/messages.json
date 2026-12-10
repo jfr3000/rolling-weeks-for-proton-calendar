@@ -8,6 +8,12 @@
   "weeks": {
     "message": "Numero di settimane"
   },
+  "weeksOptionOne": {
+    "message": "1"
+  },
+  "weeksOption": {
+    "message": "$1"
+  },
   "start": {
     "message": "Inizio"
   },
