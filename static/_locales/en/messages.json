@@ -23,9 +23,6 @@
   "applyNow": {
     "message": "Apply now"
   },
-  "disclaimer": {
-    "message": "Unofficial. Not affiliated with Proton AG. Makes no network requests."
-  },
   "saved": {
     "message": "Saved"
   },
