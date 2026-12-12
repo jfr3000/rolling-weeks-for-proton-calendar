@@ -10,7 +10,8 @@
     "test": "node --test \"test/*.test.js\"",
     "build": "node scripts/build.mjs",
     "package": "npm run build && node scripts/package.mjs",
-    "release:firefox": "node scripts/release-firefox.mjs"
+    "release:firefox": "node scripts/release-firefox.mjs",
+    "release:chrome": "node scripts/release-chrome.mjs"
   },
   "devDependencies": {
     "esbuild": "0.28.2",
