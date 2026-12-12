@@ -11,6 +11,7 @@
 //        security add-generic-password -a "$USER" -s cws-publisher-id -w
 //      Or set CWS_SERVICE_ACCOUNT_JSON and CWS_PUBLISHER_ID.
 // Bump `version` in static/manifest.base.json and commit first: the store takes each version only once.
+// `npm run release:chrome -- --check` only tests the credentials and shows the store status.
 import { execFileSync } from 'node:child_process';
 import { createSign } from 'node:crypto';
 import os from 'node:os';
@@ -88,6 +89,12 @@ console.log(`Releasing Rolling Weeks ${version} to the Chrome Web Store…`);
 
 const token = await accessToken(key);
 const before = await call(token, 'GET', `${API}/v2/${item}:fetchStatus`);
+// `--check` only proves that the credentials work and shows what the store has; it changes nothing.
+if (process.argv.includes('--check')) {
+  const live = before.publishedItemRevisionStatus;
+  console.log(`Credentials work. Live: ${live?.distributionChannels?.[0]?.crxVersion ?? 'none'} (${live?.state ?? 'no state'}); in review: ${before.submittedItemRevisionStatus?.state ?? 'nothing'}.`);
+  process.exit(0);
+}
 if (before.submittedItemRevisionStatus?.state === 'PENDING_REVIEW') {
   fail('a version is still in review. Wait for it, or cancel it in the Developer Dashboard, then run this again.');
 }
